@@ -1553,6 +1553,18 @@
       "contentHash": "e3d5c4dec38bff044207b31229fb28114d5fdb79f2c7200f3ec49a13a70024e1"
     },
     {
+      "name": "uizze-ui-research",
+      "description": "Ground web and iOS UI work in UIZZE references and validation. Use when users say \"find UI references\", \"avoid AI UI slop\", \"review this UI against real patterns\", or \"create a design contract\". Do NOT use for cloning another product or generic styling questions without a research or validation need.",
+      "category": "design",
+      "path": "(design)/uizze-ui-research",
+      "files": [
+        "SKILL.md"
+      ],
+      "author": "UIZZE https://uizze.com",
+      "version": "1.0.0",
+      "contentHash": "dff430e28cd05f0d5f896ea0329318108bd1d08b35b391b99cc65ae3d468bd91"
+    },
+    {
       "name": "vercel-deploy",
       "description": "Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"deploy and give me the link\", \"push this live\", or \"create a preview deployment\". Do NOT use for deploying to Netlify, Cloudflare, or Render (use their respective skills).",
       "category": "cloud",
