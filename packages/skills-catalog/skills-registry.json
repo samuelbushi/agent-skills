@@ -143,6 +143,18 @@
       "contentHash": "92f981122d6add656bd10cae4404fa94a79db93f3cad2cd978ef12a4eea51b83"
     },
     {
+      "name": "anti-ui-slop",
+      "description": "STOP UI SLOP. Grounds coding-agent UI work in UIZZE's 800,000+ real web and iOS screens, writes a product-specific design contract, and rejects generic output at a hard finish gate. Use when the user says \"stop UI slop\", \"make this UI less generic\", \"ground this design in real products\", \"build a distinctive interface\", or asks for a pre-ship UI finish gate. Do NOT use for choosing an aesthetic without reference evidence (use frontend-design) or standards-only accessibility review (use web-design-guidelines).",
+      "category": "design",
+      "path": "(design)/anti-ui-slop",
+      "files": [
+        "SKILL.md"
+      ],
+      "author": "github.com/samuelbushi",
+      "version": "1.0.0",
+      "contentHash": "e2bcab4ab0d840eb7e3e7909dcc833e40b4070a7f952d8e6b4dce9e252ea066f"
+    },
+    {
       "name": "aws-advisor",
       "description": "Expert AWS Cloud Advisor for architecture design, security review, and implementation guidance. Leverages AWS MCP tools for accurate, documentation-backed answers. Use when user asks about AWS architecture, security, service selection, migrations, troubleshooting, or learning AWS. Triggers on AWS, Lambda, S3, EC2, ECS, EKS, DynamoDB, RDS, CloudFormation, CDK, Terraform, Serverless, SAM, IAM, VPC, API Gateway, or any AWS service. Do NOT use for non-AWS cloud providers or general infrastructure without AWS context.",
       "category": "cloud",
